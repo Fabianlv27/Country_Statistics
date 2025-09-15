@@ -1,0 +1,1 @@
+import { ReactSVGPanZoom } from 'react-zoom-pan-pinch'
